@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Перевозки — автомобиль">
+  <rect width="64" height="64" rx="14" fill="#4C6280"/>
+  <path d="M8 40 L12 30 Q14 24 20 24 L28 24 L32 32 L44 32 Q50 32 52 38 L54 40 Q57 41 57 45 L57 46 Q57 49 54 49 L10 49 Q7 49 7 46 L7 44 Q7 41 8 40 Z" fill="#ffffff"/>
+  <path d="M19 27 L26 27 L29 33 L17 33 Z" fill="#4C6280"/>
+  <path d="M31 27 L39 27 Q42 27 43 30 L45 33 L31 33 Z" fill="#4C6280"/>
+  <circle cx="18" cy="49" r="6" fill="#ffffff"/>
+  <circle cx="18" cy="49" r="2.5" fill="#4C6280"/>
+  <circle cx="46" cy="49" r="6" fill="#ffffff"/>
+  <circle cx="46" cy="49" r="2.5" fill="#4C6280"/>
+</svg>

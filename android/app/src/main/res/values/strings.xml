@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Перевозки</string>
+    <string name="title_activity_main">Перевозки</string>
+    <string name="package_name">com.sandbox.workspace</string>
+    <string name="custom_url_scheme">com.sandbox.workspace</string>
+</resources>

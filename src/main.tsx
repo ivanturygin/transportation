@@ -1,6 +1,14 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "./index.css";
-import App from "./App.tsx";
+import App, { ErrorBoundary } from "./App.tsx";
+import { migrateStorage } from "./data/migrations.ts";
 
-ReactDOM.createRoot(document.getElementById("root")!).render(<App />);
+// Обновляем данные до версии 2 до запуска интерфейса.
+migrateStorage();
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <ErrorBoundary>
+    <App />
+  </ErrorBoundary>
+);

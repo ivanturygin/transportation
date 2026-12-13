@@ -1,5 +1,27 @@
+# Зависимости и сборка
 node_modules/
-.next/
 dist/
 build/
 *.log
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.jks
+*.keystore
+keystore.properties
+
+# Служебные каталоги и старые версии
+backups/
+web-version/
+android-version/
+workspace
+workspace/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.vscode/
