@@ -4,6 +4,10 @@ Android-приложение для учёта пассажирских пере
 
 Приложение работает офлайн, данные хранятся на устройстве в `localStorage`. Веб-версия используется только как техническая основа Capacitor и в поставку не входит — итоговый продукт это APK.
 
+## Скачать
+
+Подписанный APK: [Перевозки 2.0 — GitHub Releases](https://github.com/ivanturygin/transportation/releases/latest) (`perevozki-2.0-release.apk`).
+
 ## Возможности
 
 - Маршруты с остановками и расстояниями между ними.
@@ -84,20 +88,14 @@ cd android
 
 Workflow `.github/workflows/android.yml` запускается при push в `main` и вручную. APK скачивается из артефактов сборки.
 
-Без секретов собирается debug APK. Для обновлений поверх предыдущей версии нужна стабильная подпись. Добавьте в GitHub Secrets:
+Для обновлений поверх предыдущей версии используется постоянная подпись. Секреты уже добавлены в репозиторий:
 
 - `ANDROID_KEYSTORE_BASE64` — keystore в base64;
 - `ANDROID_KEYSTORE_PASSWORD` — пароль хранилища;
 - `ANDROID_KEY_ALIAS` — alias ключа;
 - `ANDROID_KEY_PASSWORD` — пароль ключа.
 
-Получить base64 из keystore:
-
-```bash
-base64 -w0 release.keystore
-```
-
-При наличии секретов workflow собирает подписанный release APK.
+Keystore и `keystore.properties` в репозиторий не коммитятся (они в `.gitignore`). При наличии секретов workflow собирает подписанный release APK.
 
 ## Обновление с версии 1
 
